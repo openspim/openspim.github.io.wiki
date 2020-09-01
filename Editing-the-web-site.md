@@ -37,6 +37,7 @@ Includes provide more robust formatting options and are unique to this site. Wit
 # Advanced editing with jekyll
 
 #### Install jekyll
+You will need ruby installed.
 The jekyll static site generator can be installed on Linux, MacOS and Windows. To install a local version of jekyll follow the instructions for your respective operating system [here](https://jekyllrb.com/docs/installation/).
 #### Clone the `openspim.github.io` repository
 Once jekyll has been installed, [clone](https://docs.github.com/en/enterprise/2.13/user/articles/cloning-a-repository) the the openspim.github.io repository. Navigate to the cloned repository and run `bundle install` to install the specific gems used in openspim.github.io. Once this is complete, it is a good idea to run `bundle update`.
