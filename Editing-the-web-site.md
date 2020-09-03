@@ -14,6 +14,9 @@ The *front matter* precedes the content of your page, and sets several parameter
 **layout:** This sets the page's layout. Always use setting `page`.\
 **description:** A short description of your page. Also used for the site's search engine.
 
+Additional items can be:
+**author:** The name of the page's author
+
 Find below an example front matter. You can copy and paste this code into the editor of a new page at the very top (lines 1-5). Replace the settings in the `title`,  and `description` fields with details from the new page. **Do not change the `layout: page` setting.**
 
 ```
@@ -36,8 +39,8 @@ Includes provide more robust formatting options and are unique to this site. Wit
 
 # Advanced editing with jekyll
 
-#### Install jekyll
-You will need ruby installed.
+#### Install Jekyll
+Jekyll is a Ruby framework. The installation instructions below will also help you with Ruby installation (if required).
 The jekyll static site generator can be installed on Linux, MacOS and Windows. To install a local version of jekyll follow the instructions for your respective operating system [here](https://jekyllrb.com/docs/installation/).
 #### Clone the `openspim.github.io` repository
 Once jekyll has been installed, [clone](https://docs.github.com/en/enterprise/2.13/user/articles/cloning-a-repository) the the openspim.github.io repository. Navigate to the cloned repository and run `bundle install` to install the specific gems used in openspim.github.io. Once this is complete, it is a good idea to run `bundle update`.
